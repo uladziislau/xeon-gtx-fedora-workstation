@@ -147,7 +147,7 @@ systemctl --user unmask app-windscribe\x2dtray@autostart.service
 
 #### 🔍 Check (read-only)
 ```bash
-cd ~/Projects/ai/synchronika/sync/scripts
+cd ~/Projects/synchronika/sync/scripts
 
 # Top-30 largest
 python3 fedora-package-manager.py
@@ -495,9 +495,9 @@ sudo ./scripts/optimize.sh --phase=trim
 
 ## 🔗 TOOL LINKS
 
-- **fedora-package-manager.py** — `~/Projects/ai/synchronika/sync/scripts/`
-- **major-upgrade.sh** — `~/Projects/ai/synchronika/tools/scripts/`
-- **package-strategy.md** — `~/Projects/ai/synchronika/sync/devices/xeon/software/`
+- **fedora-package-manager.py** — `~/Projects/synchronika/sync/scripts/`
+- **major-upgrade.sh** — `~/Projects/synchronika/tools/scripts/`
+- **package-strategy.md** — `~/Projects/synchronika/sync/devices/xeon/software/`
 
 ---
 

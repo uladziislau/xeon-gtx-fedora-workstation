@@ -39,8 +39,8 @@ No kernel panic / hard reset. The system was up since 10:31. At ~12:18–12:19 a
 | Service | Type | Root cause | Action taken |
 |---------|------|------------|--------------|
 | `agy-zen-proxy.service` | user | `Cannot find module '/home/uladzislau/Projects/agy-zen/dist/proxy.js'` — project does not exist | **Disabled, masked, unit file removed** |
-| `mouse-chord.service` | user | `ExecStart` pointed to `/home/uladzislau/Projects/agentica/tools/scripts/mouse-chord-daemon.py` — project renamed to `synchronika` | **Fixed**: updated path to `/home/uladzislau/Projects/ai/synchronika/sync/scripts/mouse-chord-daemon.py`, **enabled & running** |
-| `upscale-cam.service` | system | Symlink `/usr/local/bin/upscale-cam` → `/home/uladzislau/Projects/agentica/sync/devices/xeon/video/upscale-cam.sh` — target missing | **Symlink fixed** to `/home/uladzislau/Projects/ai/synchronika/sync/devices/xeon/video/upscale-cam.sh`, service **left disabled** (idea preserved for later) |
+| `mouse-chord.service` | user | `ExecStart` pointed to `/home/uladzislau/Projects/agentica/tools/scripts/mouse-chord-daemon.py` — project renamed to `synchronika` | **Fixed**: updated path to `/home/uladzislau/Projects/synchronika/sync/scripts/mouse-chord-daemon.py`, **enabled & running** |
+| `upscale-cam.service` | system | Symlink `/usr/local/bin/upscale-cam` → `/home/uladzislau/Projects/agentica/sync/devices/xeon/video/upscale-cam.sh` — target missing | **Symlink fixed** to `/home/uladzislau/Projects/synchronika/sync/devices/xeon/video/upscale-cam.sh`, service **left disabled** (idea preserved for later) |
 
 The restart storm (counters > 1970) stopped immediately after the fixes. No further "crash" occurred; the next reboot (12:43) was manual.
 
@@ -73,7 +73,7 @@ options v4l2loopback devices=1 video_nr=10 card_label="Upscaled Cam" exclusive_c
 ### windscribe-watch.service broken path
 **Issue:** `ExecStart` pointed to `/home/uladzislau/Projects/agentica/tools/scripts/windscribe-manager.sh` — project renamed to `synchronika`.
 
-**Fix:** Updated path to `/home/uladzislau/Projects/ai/synchronika/sync/scripts/windscribe-manager.sh`, updated `AGENTICA_DIR` env. Service now running.
+**Fix:** Updated path to `/home/uladzislau/Projects/synchronika/sync/scripts/windscribe-manager.sh`, updated `AGENTICA_DIR` env. Service now running.
 
 ### firewalld docker-forwarding zone
 **Issue:** Leftover firewalld zone from removed Docker installation causing `ERROR: NAME_CONFLICT` and `ERROR: INVALID_ZONE`.

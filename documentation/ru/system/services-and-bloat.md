@@ -40,8 +40,8 @@
 | Служба | Тип | Причина | Действие |
 |--------|-----|---------|----------|
 | `agy-zen-proxy.service` | user | `Cannot find module '/home/uladzislau/Projects/agy-zen/dist/proxy.js'` — проекта нет | **Отключена, замаскирована, unit-файл удалён** |
-| `mouse-chord.service` | user | `ExecStart` указывал на `/home/uladzislau/Projects/agentica/tools/scripts/mouse-chord-daemon.py` — проект переименован в `synchronika` | **Починено**: путь обновлён на `/home/uladzislau/Projects/ai/synchronika/sync/scripts/mouse-chord-daemon.py`, **включена и работает** |
-| `upscale-cam.service` | system | Symlink `/usr/local/bin/upscale-cam` → `/home/uladzislau/Projects/agentica/sync/devices/xeon/video/upscale-cam.sh` — цели нет | **Symlink поправлен** на `/home/uladzislau/Projects/ai/synchronika/sync/devices/xeon/video/upscale-cam.sh`, служба **оставлена отключённой** (идея сохранена) |
+| `mouse-chord.service` | user | `ExecStart` указывал на `/home/uladzislau/Projects/agentica/tools/scripts/mouse-chord-daemon.py` — проект переименован в `synchronika` | **Починено**: путь обновлён на `/home/uladzislau/Projects/synchronika/sync/scripts/mouse-chord-daemon.py`, **включена и работает** |
+| `upscale-cam.service` | system | Symlink `/usr/local/bin/upscale-cam` → `/home/uladzislau/Projects/agentica/sync/devices/xeon/video/upscale-cam.sh` — цели нет | **Symlink поправлен** на `/home/uladzislau/Projects/synchronika/sync/devices/xeon/video/upscale-cam.sh`, служба **оставлена отключённой** (идея сохранена) |
 
 Шторм рестартов (счётчики > 1970) прекратился сразу после исправлений. Никакого повторного «краша» не было; следующая перезагрузка (12:43) была ручной.
 
@@ -74,7 +74,7 @@ options v4l2loopback devices=1 video_nr=10 card_label="Upscaled Cam" exclusive_c
 ### Сломанный путь в windscribe-watch.service
 **Проблема:** `ExecStart` указывал на `/home/uladzislau/Projects/agentica/tools/scripts/windscribe-manager.sh` — проект переименован в `synchronika`.
 
-**Исправление:** Путь обновлён на `/home/uladzislau/Projects/ai/synchronika/sync/scripts/windscribe-manager.sh`, переменная `AGENTICA_DIR` поправлена. Служба работает.
+**Исправление:** Путь обновлён на `/home/uladzislau/Projects/synchronika/sync/scripts/windscribe-manager.sh`, переменная `AGENTICA_DIR` поправлена. Служба работает.
 
 ### firewalld зона docker-forwarding
 **Проблема:** Остаточная зона firewalld от удалённого Docker вызывала `ERROR: NAME_CONFLICT` и `ERROR: INVALID_ZONE`.
