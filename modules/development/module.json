@@ -4,6 +4,10 @@
   "remote": "uladziislau/xeon-gtx-fedora-workstation",
   "class": "tool",
   "lifecycle": "active",
+  "ui": {
+    "hasGui": false,
+    "surface": "none"
+  },
   "stateSource": {
     "type": "backlog",
     "path": "data/modules/development/tasks.development.json"
